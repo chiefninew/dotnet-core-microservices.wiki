@@ -1,6 +1,6 @@
 # Docker Commands
 
-| Plugin | README |
+| Command | Description |
 | ------ | ------ |
 | docker pull image | pull image from docker repository |
 | docker pull image:tag | pull specific image tag |
