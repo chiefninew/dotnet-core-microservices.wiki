@@ -75,6 +75,6 @@ CMD ["node", "server.js"]
 # References
 - [docker-cli](https://docs.docker.com/engine/reference/commandline/cli/)
 - [compose-cli](https://docs.docker.com/compose/reference/)
-- [dockerfil](https://docs.docker.com/engine/reference/builder/)
+- [dockerfile](https://docs.docker.com/engine/reference/builder/)
 - [compose file](https://docs.docker.com/compose/compose-file/)
 
