@@ -1,6 +1,6 @@
 # Docker Commands
 
-| Command | Description |
+| Plugin | README |
 | ------ | ------ |
 | docker pull image | pull image from docker repository |
 | docker pull image:tag | pull specific image tag |
@@ -71,4 +71,10 @@ COPY . /home/app
 
 CMD ["node", "server.js"]
 ```
+
+# References
+- [docker-cli](https://docs.docker.com/engine/reference/commandline/cli/)
+- [compose-cli](https://docs.docker.com/compose/reference/)
+- [dockerfil](https://docs.docker.com/engine/reference/builder/)
+- [compose file](https://docs.docker.com/compose/compose-file/)
 
